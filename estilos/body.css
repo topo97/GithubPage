@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+  html, body {
+  height: 100%; /* Ocupa toda la altura de la pantalla */
+
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #fff; /* Fondo blanco puro */
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+
+}

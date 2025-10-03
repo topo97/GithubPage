@@ -1,0 +1,49 @@
+   /* MAIN */
+.fondo {  
+  height: 90vh;
+  background: url('./assets/ofiina.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #F6F0F0;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700; /* Negrita */
+  font-size: 90px;
+}
+
+h1 {
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+h1:hover {
+  transform: scale(1.1); /* aumenta tamaño al pasar el mouse */
+}
+
+p, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400; /* Normal */
+  font-size: 40px;
+}
+@media (max-width: 768px) {
+  body{
+    background-color: white;
+  }
+  .cards {
+    flex-direction: column;
+    gap: 1rem;    
+    height: auto;
+    width: 100%;
+  }
+  .title h3 {
+      font-size: 24px;
+        font-weight: 200;
+        text-decoration: underline;
+    }
+
+}
